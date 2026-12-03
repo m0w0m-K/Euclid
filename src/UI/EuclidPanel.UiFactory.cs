@@ -855,6 +855,7 @@ namespace Euclid
             var mainButton = visualTab != null ? visualTab.button : tabObject.GetComponent<Button>();
             if (visualTab != null)
             {
+                visualTab.levelEventType = (LevelEventType)(-1);
                 if (visualTab.icon != null)
                 {
                     visualTab.icon.enabled = false;
